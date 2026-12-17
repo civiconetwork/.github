@@ -1,46 +1,60 @@
-# CIVICO
+<img src="https://raw.githubusercontent.com/civiconetwork/.github/main/profile/assets/banner.png" alt="Civico. Seen, not sold. A proposed protocol for communities to recognise verified care, and answer it in kind." width="100%">
 
-**An open protocol that recognises what people give to society and lets communities give something back.**
+Every society runs on work that no one pays for. A daughter who sits with her father through the night. A
+neighbour who checks that the old man two doors down has taken his medicines. This work holds the world
+together, and almost none of it is seen.
 
-Care, teaching, volunteering and other community work keep a society running, but most of it is never counted.
-CIVICO records that work once two independent institutions have verified it. In return, the community can offer
-something back: a local good or service, or a public honour.
+Civico is a proposal to see that work, verify it, and let the community that benefits answer in kind, without
+turning care into a commodity.
+
+> **Status:** proposed. No node is live yet. Every rate and rule in our documents is illustrative until a node
+> adopts it.
 
 ## How it works
 
-1. **Someone gives a service.** For example, a volunteer makes a two-hour home-care visit, and the visit is
-   recorded in an app the community already uses.
-2. **Two institutions sign.** One confirms that the service was given. An independent second one checks the
-   evidence. Nothing is issued unless both sign.
-3. **The person receives a credential.** It is a verifiable credential that the person holds in their own
-   identity wallet and that anyone can check.
-4. **The person also receives Points.** Points add to a lifetime record that never goes down. Usable Points
-   can each be used once, for an offer from a local provider or for a public honour.
+1. **Care is recorded.** A visit or other act of care is recorded in an app the community already uses.
+2. **Two keys confirm it.** One institution confirms the care was given. A second, independent one checks the
+   evidence. Nothing is recorded unless both sign.
+3. **The person holds the proof.** They receive a verifiable credential in their own wallet that anyone can
+   check.
+4. **The community answers.** Points add to a lifetime record that only ever grows. Spendable points can be
+   used once, for an offer from a local provider or for a public honour.
 
-Points are not money. They cannot be sold, transferred or exchanged for cash.
+## What Civico is
 
-## What CIVICO stands for
+- **A federated protocol.** Open rules that any community can run, and no one owns.
+- **Recognition of real care.** Acts recorded in a Digital Public Good and confirmed by two independent keys.
+- **Local by design.** Each node is sovereign, under its own law, deciding what it values.
+- **Reciprocal.** Communities answer contribution with offers they freely choose to give.
 
-- **Two keys, always.** No single person or institution can create a record alone.
-- **No override.** Nobody, including a government operator, can add or remove Points outside the rules.
-- **Private by default.** Personal and health data never goes on any public ledger. Only proofs are public, so
-  anyone can check that nothing changed in secret.
-- **Federated.** Each community or country runs its own node under its own law. No central authority admits or
-  expels anyone.
-- **AI advises, people decide.** Models can flag problems, but they never hold a key or approve a claim.
-- **Open standards.** CIVICO is built from open specifications and connects to systems that already exist,
-  instead of replacing them.
+## What Civico is not
 
-## Where it is
+- **A currency or an investment.** Points cannot be sold, transferred or cashed, by anyone.
+- **A social credit system.** Nobody is scored, ranked or excluded for not taking part.
+- **A replacement for wages or care.** Paid duties never earn points. Essential care never depends on joining.
+- **A platform that owns anyone.** No fees, no investors, no data sold.
 
-CIVICO is an early, proposed design. We are prototyping it on open digital public infrastructure, starting
-with one narrow first use case before anything larger. No node is live yet, and every rate and rule shown in
-our documents is illustrative until a node adopts it.
+## What we hold to
+
+- **Recognition only ever adds.** What you gave stays given.
+- **Care comes first.** No rule may disrupt clinical care.
+- **Private by default.** Personal and health data never goes on any ledger. Only proofs are public.
+- **AI advises, people decide.** Models can flag problems. They never hold a key or approve a claim.
+- **Open standards.** Civico connects to systems that already exist instead of replacing them.
 
 ## Get involved
 
-Anyone can help: with the protocol itself, or with research, policy, design, writing, review or a pilot.
-Start with the [contributing guide](https://github.com/civicoprotocol/.github/blob/main/CONTRIBUTING.md).
+Anyone can help: with the protocol, or with research, policy, design, writing, translation or a pilot.
 
-Open an [issue](https://github.com/civicoprotocol/.github/issues) to ask a question, share an idea or tell us
-how you would like to help.
+- Read the [contributing guide](https://github.com/civiconetwork/.github/blob/main/CONTRIBUTING.md).
+- Open an [issue](https://github.com/civiconetwork/.github/issues) to ask a question or share an idea.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/civiconetwork/.github/main/profile/assets/lockup-paper.svg">
+  <img src="https://raw.githubusercontent.com/civiconetwork/.github/main/profile/assets/lockup-ink.svg" alt="Civico" width="120">
+</picture>
+
+<sub>Civilisational Infrastructure Co-operative for Open Societies<br>
+<i>Dharmo rakṣati rakṣitaḥ.</i> Dharma protects those who protect it.</sub>

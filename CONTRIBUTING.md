@@ -1,17 +1,17 @@
-# Contributing to CIVICO
+# Contributing to Civico
 
-Thank you for wanting to help. CIVICO is an open protocol, and it gets better when people from different fields
+Thank you for wanting to help. Civico is an open protocol, and it gets better when people from different fields
 take part. You do not need to write code, and you do not need permission to start.
 
 Every contribution starts in the same place: open an
-[issue](https://github.com/civicoprotocol/.github/issues) and tell us what you have in mind. We reply on the
+[issue](https://github.com/civiconetwork/.github/issues) and tell us what you have in mind. We reply on the
 issue and help you find the right next step.
 
 ## Ways to contribute
 
 ### 1. Shape the protocol
 
-The rules of CIVICO are written as **CIVICO Improvement Proposals (CVIPs)**. A CVIP covers how Points are
+The rules of Civico are written as **Civico Improvement Proposals (CVIPs)**. A CVIP covers how points are
 issued and used, how nodes join, how outside systems connect, or how the process itself works. Anyone can write
 one: a developer, an institution, a community group or a citizen. No fee, sponsor or membership is needed.
 
@@ -38,12 +38,12 @@ implementation is optional.
 
 Every CVIP must keep these eight rules. A proposal that breaks one is not taken forward.
 
-1. **Changes look forward.** No change may reduce Points already earned.
+1. **Changes look forward.** No change may reduce points already earned.
 2. **Care comes first.** No change may disrupt clinical care.
-3. **No cash, no transfer.** No sale, transfer, cash value, yield or fee tied to Points.
-4. **Two keys always.** Points always need signatures from two different institutions.
+3. **No cash, no transfer.** No sale, transfer, cash value, yield or fee tied to points.
+4. **Two keys always.** points always need signatures from two different institutions.
 5. **No personal data on any ledger.**
-6. **Nobody governs by holding Points, money or keys.**
+6. **Nobody governs by holding points, money or keys.**
 7. **Whoever pays does not control.** Funders get no say over who is eligible, what is issued or how it is
    verified.
 8. **Everything is published,** including the reasons for each decision.
@@ -56,7 +56,7 @@ verification, privacy, fairness, governance and abuse are especially welcome. Op
 
 ### 3. Bring your field
 
-CIVICO is as much about people and institutions as about technology. We need help with:
+Civico is as much about people and institutions as about technology. We need help with:
 
 - **Philosophy and ethics:** what reciprocity means, and what should never be counted.
 - **Policy and law:** how a node fits local law, identity rules and financial regulation.
